@@ -24,6 +24,8 @@ jobs:
           gradle-version: '8.7'
 
       - name: Đóng gói file APK
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: gradle assembleDebug
 
       - name: Xuất file APK để tải về
